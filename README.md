@@ -4,7 +4,7 @@ Hi, I'm Shakthi 👋 A passionate Computer Science student driven to solve real-
 
 With a solid background in Python, Java, SQL, and Data Analytics, I enjoy turning raw data into actionable business value and building intelligent applications. I actively participate in hackathons, developing AI-driven solutions ranging from voice-assisted crop recommendation systems to automated complaint routing platforms[cite: 1].
 
----
+
 
 ### 💼 Professional Overview
 
@@ -14,7 +14,7 @@ With a solid background in Python, Java, SQL, and Data Analytics, I enjoy turnin
 * 🏆 **Hackathons & Competitions:** Chemovate 2.0 & ITERIX 26 Participant (Built AI-powered crop recommendation & grievance auto-routing solutions)[cite: 1]
 * 💬 **Ask me about:** Python, SQL, Scikit-learn, Pandas, Data Preprocessing, and AI Chatbots[cite: 1]
 
----
+
 
 ### 🛠️ Tech Stack
 
@@ -30,7 +30,7 @@ With a solid background in Python, Java, SQL, and Data Analytics, I enjoy turnin
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
+
 
 ### 🧠 Areas of Interest
 
@@ -39,7 +39,7 @@ With a solid background in Python, Java, SQL, and Data Analytics, I enjoy turnin
 * Natural Language Processing & Chatbot Systems[cite: 1]
 * Problem Solving & Algorithm Design[cite: 1]
 
----
+
 
 ### 📫 How to reach me:
 
